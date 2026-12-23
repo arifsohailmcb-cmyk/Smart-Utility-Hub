@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Top-Left quadrant: Calculator tile -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,28h14c3.31,0 6,2.69 6,6v14c0,3.31 -2.69,6 -6,6H34c-3.31,0 -6,-2.69 -6,-6V34c0,-3.31 2.69,-6 6,-6z" />
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M39.5,35h3v4.5H47v3h-4.5V47h-3v-4.5H35v-3h4.5z" />
+
+    <!-- Top-Right quadrant: Clock tile -->
+    <path
+        android:fillColor="#E0F2FE"
+        android:pathData="M60,28h14c3.31,0 6,2.69 6,6v14c0,3.31 -2.69,6 -6,6H60c-3.31,0 -6,-2.69 -6,-6V34c0,-3.31 2.69,-6 6,-6z" />
+    <path
+        android:strokeColor="#0D9488"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M67,33a8,8 0 1,0 0,16a8,8 0 1,0 0,-16z" />
+    <path
+        android:strokeColor="#0F172A"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M67,36.5L67,41.5L70.5,43.5" />
+
+    <!-- Bottom-Left quadrant: Notes tile -->
+    <path
+        android:fillColor="#FEF3C7"
+        android:pathData="M34,54h14c3.31,0 6,2.69 6,6v14c0,3.31 -2.69,6 -6,6H34c-3.31,0 -6,-2.69 -6,-6V60c0,-3.31 2.69,-6 6,-6z" />
+    <path
+        android:strokeColor="#D97706"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M35,63h12M35,69h8.5" />
+
+    <!-- Bottom-Right quadrant: Check / Todo tile -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,54h14c3.31,0 6,2.69 6,6v14c0,3.31 -2.69,6 -6,6H60c-3.31,0 -6,-2.69 -6,-6V60c0,-3.31 2.69,-6 6,-6z" />
+    <path
+        android:strokeColor="#0D9488"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M61.5,67.5L65.5,71.5L73,63" />
+
+</vector>
